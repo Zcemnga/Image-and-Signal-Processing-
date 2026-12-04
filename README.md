@@ -10,15 +10,16 @@
 | `README.md` | This file. Provides instructions to help the user run the code in **Project Notebook Group 31.ipynb** successfully |
 
 
-## Further Setup Instructions
+## Additional Setup Instructions
+### Modifying the environment
 
-1. After activating the environment (**MPHY0058_environment.yml**) in **Miniforge Prompt** (Windows) or **Terminal** (Mac), install **OpenCV** (if not installed already).
+1. After activating the environment (**MPHY0058_environment**) in **Miniforge Prompt** (Windows) or **Terminal** (Mac), install **OpenCV** (if not installed already).
    ```sh
    conda install -c conda-forge opencv
    ```
-2. Install **pyvideoreader**
+2. Install **pyvideoreader**.
    ```sh
    pip install pyvideoreader
    ```
-4. After opening Project Notebook Group 31.ipynb in **VS Code**, 
-5.
+###  Accessing the video
+1. After opening Project Notebook Group 31.ipynb in **VS Code** and selecting the right kernel (**MPHY0058_environment**), 
