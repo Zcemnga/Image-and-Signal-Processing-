@@ -10,11 +10,14 @@
 | `README.md` | This file. Provides instructions to help the user run the code in **Project Notebook Group 31.ipynb** successfully |
 
 
-## Before the lab
+## Setup Instructions
 
-You installed Miniforge and `MPHY0058_environment` in an earlier lab session.
+Extra packages must be installed to the module environment (**MPHY0058_environment**).
 
-1. Follow `SETUP_GUIDE.md`, steps 1–7, to check the environment and connect it to VS Code.
-2. Open `00_check_environment.ipynb` in VS Code, select the **MPHY0058_environment** kernel and choose **Run All**.
-3. If it prints **Environment OK**, you are ready, and you can start the lab notebook as soon as you arrive.
-4. If it doesn't, come to the first 45 minutes of the lab, which is a setup clinic. Bring your laptop and charger, and note the error message.
+1. After activating the environment in Miniforge (Windows) or Terminal (Mac), install OpenCV (if not installed already).
+   ```sh
+   conda install -c conda-forge opencv
+   ```
+3. 
+4. 
+5.
