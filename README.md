@@ -1,6 +1,5 @@
-# MPHY0058 Week 7 lab: MRI images in Python
-
-## What is in this folder
+# Group 31 Image and Signal Processing Coursework
+## What is in this repository
 
 | File/Folder | What it is for |
 |---|---|
