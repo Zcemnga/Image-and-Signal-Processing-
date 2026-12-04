@@ -21,5 +21,6 @@
    ```sh
    pip install pyvideoreader
    ```
-###  Accessing the video
-1. After opening Project Notebook Group 31.ipynb in **VS Code** and selecting the right kernel (**MPHY0058_environment**), 
+###  Accessing video_of_finger.MOV
+1. Find **video_of_finger.MOV** in the **data** folder located under the **Coursework** tab on this module's **Moodle** page.
+2. Copy and paste it directly into the **data** folder on 
