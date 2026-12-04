@@ -22,5 +22,5 @@
    pip install pyvideoreader
    ```
 ###  Accessing video_of_finger.MOV
-1. Find **video_of_finger.MOV** in the **data** folder located under the **Coursework** tab on this module's **Moodle** page.
-2. After cloning this repository in VS Code, copy and paste **video_of_finger.MOV** directly into the **data** folder on **VS Code**.
+1. Download the **data** folder located under the **Coursework** tab on this module's **Moodle** page.
+2. Find **video_of_finger.MOV** and copy and paste it into the  the **data** folder on **VS Code** (after cloning the repository).
